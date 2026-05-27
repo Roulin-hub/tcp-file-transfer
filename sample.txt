@@ -1,0 +1,3 @@
+Hello Server
+This file is sent using TCP socket programming.
+
